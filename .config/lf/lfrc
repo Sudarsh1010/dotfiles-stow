@@ -1,0 +1,15 @@
+set preview true
+set hidden true
+set icons true
+
+# Open files in Helix
+cmd open ${{
+    case "$f" in
+        *.png|*.jpg|*.jpeg|*.gif|*.webp) ;;
+        *) hx "$f" ;;
+    esac
+}}
+
+map <enter> open
+map o open
+
