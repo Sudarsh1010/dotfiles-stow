@@ -31,14 +31,13 @@ style = "Underline"
 unfocused_hollow = false
 
 [font]
-size = 18
+size = 12
 offset.x = 1
 offset.y = 3
 bold.style = "Medium"
 
 [font.normal]
 family = "Iosevka Nerd Font Propo"
-style = "ExtraLight"
 
 [general]
 live_config_reload = true
