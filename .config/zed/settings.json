@@ -1,0 +1,82 @@
+{
+  "agent": {
+    "dock": "left",
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry",
+    },
+    "opencode": {
+      "args": ["acp"],
+      "command": "opencode",
+      "type": "custom",
+    },
+  },
+  "auto_indent": "syntax_aware",
+  "base_keymap": "VSCode",
+  "buffer_font_family": ".ZedMono",
+  "buffer_font_size": 15,
+  "cursor_blink": false,
+  "document_symbols": "on",
+  "git_panel": {
+    "dock": "right",
+  },
+  "hide_mouse": "on_typing_and_action",
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_parameter_hints": true,
+    "show_type_hints": true,
+  },
+  "preferred_line_length": 100,
+  "project_panel": {
+    "default_width": 240,
+    "dock": "right",
+    "file_icons": true,
+    "folder_icons": true,
+    "git_status": true,
+    "hide_gitignore": false,
+  },
+  "relative_line_numbers": "enabled",
+  "scroll_beyond_last_line": "off",
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "soft_wrap": "editor_width",
+  "tab_size": 2,
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+  },
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": false,
+  },
+  "terminal": {
+    "font_family": ".ZedMono",
+    "font_size": 14,
+    "line_height": "comfortable",
+    "shell": {
+      "program": "fish",
+    },
+  },
+  "text_rendering_mode": "subpixel",
+  "theme": {
+    "dark": "Gruvbox Dark Hard",
+    "light": "Gruvbox Light Soft",
+    "mode": "dark",
+  },
+  "ui_font_family": ".ZedMono",
+  "ui_font_size": 16,
+  "use_auto_surround": true,
+  "use_autoclose": true,
+  "vertical_scroll_margin": 8,
+  "vim": {
+    "use_smartcase_find": true,
+  },
+  "vim_mode": true,
+}
