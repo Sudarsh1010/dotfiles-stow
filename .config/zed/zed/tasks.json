@@ -1,0 +1,7 @@
+[
+  {
+    "command": "lazygit",
+    "label": "git",
+    "use_new_terminal": true
+  }
+]

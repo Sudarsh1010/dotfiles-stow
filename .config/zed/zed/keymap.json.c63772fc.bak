@@ -1,0 +1,71 @@
+[
+  {
+    "bindings": {
+      "d": "project_panel::Delete",
+      "escape": "menu::Cancel",
+      "h": "project_panel::CollapseSelectedEntry",
+      "j": "menu::SelectNext",
+      "k": "menu::SelectPrevious",
+      "l": "project_panel::Open",
+      "n": "project_panel::NewFile",
+      "o": "project_panel::Open",
+      "r": "project_panel::Rename",
+      "shift-n": "project_panel::NewDirectory",
+      "y": "workspace::CopyPath"
+    },
+    "context": "ProjectPanel && not_editing"
+  },
+  {
+    "bindings": {
+      "ctrl-w h": "workspace::ActivatePaneLeft",
+      "ctrl-w j": "workspace::ActivatePaneDown",
+      "ctrl-w k": "workspace::ActivatePaneUp",
+      "ctrl-w l": "workspace::ActivatePaneRight",
+      "ctrl-w q": "pane::CloseActiveItem",
+      "ctrl-w s": "pane::SplitDown",
+      "ctrl-w v": "pane::SplitRight"
+    },
+    "context": "Workspace || (vim_mode == normal && !menu)"
+  },
+  {
+    "bindings": {
+      "ctrl-/": "terminal_panel::Toggle"
+    },
+    "context": "Workspace || Editor || Dock || Terminal"
+  },
+  {
+    "bindings": {
+      "s s": "pane::SplitRight",
+      "s v": "pane::SplitDown",
+      "shift-h": "pane::ActivatePreviousItem",
+      "shift-l": "pane::ActivateNextItem",
+      "shift-tab": "pane::ActivatePreviousItem",
+      "tab": "pane::ActivateNextItem",
+      "t e": "workspace::NewFile",
+      "space e": "workspace::ToggleRightDock",
+      "space f b": "pane::ActivateNextItem",
+      "space f f": "file_finder::Toggle",
+      "space f shift-b": "pane::ActivatePreviousItem",
+      "space space": "file_finder::Toggle",
+      "space g g": [
+        "task::Spawn",
+        {
+          "reveal_target": "center",
+          "task_name": "git"
+        }
+      ],
+      "space b b": "pane::ActivateNextItem",
+      "space b d": "pane::CloseActiveItem",
+      "space s s": "outline::Toggle",
+      "space q": "pane::CloseActiveItem",
+      "space w": "workspace::Save"
+    },
+    "context": "vim_mode == normal && !menu"
+  },
+  {
+    "bindings": {
+      "space c d": "editor::ToggleInlineDiagnostics"
+    },
+    "context": "vim_mode == normal && Editor"
+  }
+]
